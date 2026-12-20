@@ -4,7 +4,7 @@ import { makeColors } from './make-colors.js'
 
 // Pitch black: the page is true #000000, every other surface only a hair above it.
 const { theme, problems } = makeColors({
-  label: 'Midnight',
+  label: 'Pitch Black',
   roles: { accent: '#7aa2f7', danger: '#f7768e', success: '#7fd99a', warning: '#e0af68', pro: '#bb9af7' },
   only: 'dark',
   dark: {
