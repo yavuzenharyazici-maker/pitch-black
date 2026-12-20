@@ -1,0 +1,11 @@
+{
+  "name": "midnight-marketplace",
+  "owner": { "name": "midnight-mod" },
+  "plugins": [
+    {
+      "name": "midnight",
+      "source": "./",
+      "description": "A complete pitch-black dark interface: true black surfaces, neutral gray text, muted accents."
+    }
+  ]
+}
